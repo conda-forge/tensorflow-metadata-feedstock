@@ -1,13 +1,13 @@
 {% set name = "tensorflow-metadata" %}
-{% set version = "1.21.0" %}
+{% set version = "1.22.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/py3/t/tensorflow-metadata/tensorflow_metadata-{{ version }}-py3-none-any.whl
-  sha256: 0520806bf3bdd9157333203a3aa0e8afde2a97cc619f15ba622603dc6c898d1f
+  url: https://files.pythonhosted.org/packages/py3/t/tensorflow-metadata/tensorflow_metadata-{{ version }}-py3-none-any.whl
+  sha256: d791915c0845afbe19f351694cf5d08af1ae1b85f95b0a1ae0b6f116f045080e
 
 build:
   number: 0
